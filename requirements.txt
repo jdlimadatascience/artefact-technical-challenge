@@ -1,0 +1,8 @@
+streamlit
+langchain==0.3.14
+langchain-community==0.3.14
+langchain-core==0.3.29
+langchain-groq==0.2.3
+langchain-huggingface==0.1.2
+langgraph==0.2.60
+python-dotenv
